@@ -1,0 +1,17 @@
+[Unit]
+Description=Generador automático de música cristiana para YouTube
+After=network.target
+
+[Service]
+Type=simple
+User=user
+WorkingDirectory=/home/user/christian-music-automation
+ExecStart=/home/user/christian-music-automation/venv/bin/python scheduler.py --time 08:00
+Restart=on-failure
+RestartSec=60
+StandardOutput=journal
+StandardError=journal
+Environment=DISPLAY=:0
+
+[Install]
+WantedBy=multi-user.target

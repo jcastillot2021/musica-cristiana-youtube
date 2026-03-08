@@ -1,0 +1,24 @@
+# Claves y secretos - NUNCA subir a GitHub
+.env
+client_secrets.json
+youtube_credentials.json
+*.pickle
+
+# Videos y audios generados (son grandes)
+output/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Logs
+*.log
+scheduler.log
+
+# Windows
+Thumbs.db
+Desktop.ini
